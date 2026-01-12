@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Dashboard | Visual Anomaly Detection</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="navbar">
+    <h2>Visual Anomaly Detection</h2>
+    <div id="userInfo"></div>
+    <button onclick="logout()">Logout</button>
+</div>
+
+
+
+<div class="container">
+
+    <!-- DETECTION CARD -->
+     <div class="card-header">
+   
+
+    <a href="https://drive.google.com/uc?export=download&id=141RRwFZ000efdQjA-XO2uunfndOtGNS5"
+       class="sample-link"
+       title="Download sample defect images">
+         Download sample dataset
+    </a>
+  </div>
+
+
+
+    <div class="card">
+        <h2>Upload Image for Detection</h2>
+        <input type="file" id="imageInput">
+        <br>
+        <button class="primary" onclick="detect()">Detect Defect</button>
+        <div id="loader" class="loader"></div>
+
+        <p id="status"></p>
+        <span id="resultBadge" class="badge"></span>
+
+
+        <div class="results">
+            <div>
+                <h3>Defect Boundary</h3>
+                <img id="outlineImg">
+            </div>
+
+            <div>
+                <h3>Defect Area</h3>
+                <img id="filledImg">
+            </div>
+        </div>
+    </div>
+
+    <!-- HISTORY CARD -->
+   <table id="historyTable">
+    <tr>
+        <th>Image</th>
+        <th>Result</th>
+        <th>Score</th>
+        <th>Time</th>
+        <th>Action</th>
+    </tr>
+</table>
+<div style="text-align:center; margin-top:20px;">
+    <button id="loadMoreBtn" class="primary"
+            onclick="loadMoreHistory()">
+        Load More
+    </button>
+
+    <button id="loadLessBtn" class="primary"
+            onclick="loadLessHistory()"
+            style="display:none;">
+        Load Less
+    </button>
+</div>
+
+<div id="resultModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+
+        <h3>Detection Result</h3>
+
+        <div class="results">
+            <div>
+                <h4>Defect Boundary</h4>
+                <img id="modalOutline">
+            </div>
+            <div>
+                <h4>Defect Area</h4>
+                <img id="modalFilled">
+            </div>
+        </div>
+    </div>
+</div>
+
+</div>
+<script src="js/app.js"></script>
+<script src="js/dashboard.js"></script>
+<footer class="footer">
+    Built with CNN-based Patch Anomaly Detection · Flask · PyTorch · Vanilla JS
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+    color: #222;
+}
+
+/* NAVBAR */
+.navbar {
+    background: linear-gradient(120deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links a {
+    margin-left: 20px;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.btn-outline {
+    border: 2px solid white;
+    padding: 6px 14px;
+    border-radius: 6px;
+}
+
+/* HERO */
+.hero {
+    height: 85vh;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    display: flex;
+    align-items: center;
+    padding: 0 80px;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero-content h2 {
+    font-size: 44px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+.hero-buttons {
+    margin-top: 25px;
+}
+
+.btn-primary {
+    background: #ffb347;
+    color: black;
+    padding: 12px 26px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 15px;
+}
+
+.btn-secondary {
+    border: 2px solid white;
+    padding: 12px 26px;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+}
+
+/* FEATURES */
+.features {
+    padding: 70px 50px;
+    background: white;
+    text-align: center;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.feature-card {
+    background: #f4f6fb;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+}
+
+/* HOW IT WORKS */
+.how {
+    padding: 70px 40px;
+    background: #eef1f7;
+    text-align: center;
+}
+
+.steps {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.step {
+    background: white;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* CTA */
+.cta {
+    background: linear-gradient(135deg, #2a5298, #1e3c72);
+    color: white;
+    padding: 60px;
+    text-align: center;
+}
+
+.cta p {
+    margin: 15px 0 25px;
+}
+
+/* FOOTER */
+footer {
+    background: #0f2027;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
